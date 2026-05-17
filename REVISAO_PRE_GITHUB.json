@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "Sem conflito Git": true,
+    "index.html existe": true,
+    "style.css existe": true,
+    "script.js existe": true,
+    "Sem .git no projeto": true,
+    "Sem assets quebrados": true,
+    "Botão mobile vai para montar": true,
+    "Botão fixo some no modal": true,
+    "fecharModal limpa modal-open": true,
+    "Taxa de entrega clara": true,
+    "Formulário do cliente existe": true,
+    "Retirada esconde endereço": true,
+    "Toast existe": true,
+    "Apenas um mostrarAviso": true,
+    "Sem order -1 no carrinho": true,
+    "Menu mobile acessível": true
+  },
+  "missing_assets": [],
+  "assets_mb": 0.89
+}
